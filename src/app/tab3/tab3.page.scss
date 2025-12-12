@@ -1,0 +1,59 @@
+.timer-container {
+    margin: 50px 20px;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.calendar-clock {
+    margin-bottom: 30px;
+
+    h2 {
+        font-size: 1.5rem;
+        font-weight: bold;
+        color: var(--ion-color-dark);
+        margin: 0;
+    }
+
+    h3 {
+        font-size: 2.5rem;
+        font-weight: 300;
+        color: var(--ion-color-primary);
+        margin: 5px 0 0;
+    }
+}
+
+.timer-display {
+    font-size: 5rem;
+    font-weight: 800;
+    color: var(--ion-color-dark);
+    font-variant-numeric: tabular-nums;
+    text-shadow: 2px 2px 0px var(--ion-color-secondary);
+}
+
+.timer-controls {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.control-btn.large {
+    width: 80px;
+    height: 80px;
+    --icon-font-size: 40px;
+}
+
+.control-btn.small {
+    width: 50px;
+    height: 50px;
+}
+
+.timer-status {
+    margin-top: 20px;
+    font-size: 1.2rem;
+    color: var(--ion-color-medium);
+    font-weight: 500;
+}

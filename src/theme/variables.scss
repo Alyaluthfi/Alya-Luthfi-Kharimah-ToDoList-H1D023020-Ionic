@@ -1,2 +1,88 @@
-// For information on how to create your own theme, please refer to:
-// https://ionicframework.com/docs/theming/
+// Ionic Variables and Theming. For more info, please see:
+// http://ionicframework.com/docs/theming/
+
+/** Ionic CSS Variables **/
+:root {
+    /* Set entire app text color to avoid pure black */
+    --ion-text-color: #5d4037;
+    /* Soft Brown */
+    --ion-background-color: #fff0f5;
+    /* Light background */
+
+
+    /** primary (Pink) **/
+    --ion-color-primary: #ff80ab;
+    --ion-color-primary-rgb: 255, 128, 171;
+    --ion-color-primary-contrast: #ffffff;
+    --ion-color-primary-contrast-rgb: 255, 255, 255;
+    --ion-color-primary-shade: #e07096;
+    --ion-color-primary-tint: #ff8db4;
+
+    /** secondary (Light White/Pink) **/
+    --ion-color-secondary: #fce4ec;
+    --ion-color-secondary-rgb: 252, 228, 236;
+    --ion-color-secondary-contrast: #ff80ab;
+    --ion-color-secondary-contrast-rgb: 255, 128, 171;
+    --ion-color-secondary-shade: #dec9d0;
+    --ion-color-secondary-tint: #fce7ee;
+
+    /** tertiary (Soft Pink) **/
+    --ion-color-tertiary: #fccde2;
+    --ion-color-tertiary-rgb: 252, 205, 226;
+    --ion-color-tertiary-contrast: #5d4037;
+    /* Brown text */
+    --ion-color-tertiary-contrast-rgb: 93, 64, 55;
+    --ion-color-tertiary-shade: #deb4c7;
+    --ion-color-tertiary-tint: #fcd2e5;
+
+    /** success **/
+    --ion-color-success: #2dd36f;
+    --ion-color-success-rgb: 45, 211, 111;
+    --ion-color-success-contrast: #ffffff;
+    --ion-color-success-contrast-rgb: 255, 255, 255;
+    --ion-color-success-shade: #28ba62;
+    --ion-color-success-tint: #42d77d;
+
+    /** warning (Soft Yellow) **/
+    --ion-color-warning: #fff59d;
+    --ion-color-warning-rgb: 255, 245, 157;
+    --ion-color-warning-contrast: #5d4037;
+    /* Brown text */
+    --ion-color-warning-contrast-rgb: 93, 64, 55;
+    --ion-color-warning-shade: #e0d88a;
+    --ion-color-warning-tint: #fff6a7;
+
+    /** danger **/
+    --ion-color-danger: #eb445a;
+    --ion-color-danger-rgb: 235, 68, 90;
+    --ion-color-danger-contrast: #ffffff;
+    --ion-color-danger-contrast-rgb: 255, 255, 255;
+    --ion-color-danger-shade: #cf3c4f;
+    --ion-color-danger-tint: #ed576b;
+
+    /** dark (Replaced Black with Deep Rose/Brown) **/
+    --ion-color-dark: #5d4037;
+    --ion-color-dark-rgb: 93, 64, 55;
+    --ion-color-dark-contrast: #ffffff;
+    --ion-color-dark-contrast-rgb: 255, 255, 255;
+    --ion-color-dark-shade: #3e2723;
+    --ion-color-dark-tint: #8d6e63;
+
+    /** medium **/
+    --ion-color-medium: #a1887f;
+    /* Brownish medium */
+    --ion-color-medium-rgb: 161, 136, 127;
+    --ion-color-medium-contrast: #ffffff;
+    --ion-color-medium-contrast-rgb: 255, 255, 255;
+    --ion-color-medium-shade: #8d7770;
+    --ion-color-medium-tint: #ab948c;
+
+    /** light **/
+    --ion-color-light: #fff0f5;
+    /* LavenderBlush */
+    --ion-color-light-rgb: 255, 240, 245;
+    --ion-color-light-contrast: #5d4037;
+    --ion-color-light-contrast-rgb: 93, 64, 55;
+    --ion-color-light-shade: #e0d3d8;
+    --ion-color-light-tint: #fff1f6;
+}

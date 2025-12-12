@@ -1,0 +1,27 @@
+.completed {
+    text-decoration: line-through;
+    color: var(--ion-color-medium);
+}
+
+h2 {
+    font-weight: bold;
+    color: var(--ion-color-dark);
+}
+
+p {
+    color: var(--ion-color-medium-shade);
+}
+
+.deadline-text {
+    font-size: 0.8em;
+    color: var(--ion-color-danger);
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.empty-state {
+    text-align: center;
+    margin-top: 50px;
+    color: var(--ion-color-medium);
+}

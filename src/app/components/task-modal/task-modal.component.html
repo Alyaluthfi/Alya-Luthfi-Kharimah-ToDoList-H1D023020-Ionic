@@ -1,0 +1,37 @@
+<ion-header>
+    <ion-toolbar color="primary">
+        <ion-buttons slot="start">
+            <ion-button (click)="cancel()">Cancel</ion-button>
+        </ion-buttons>
+        <ion-title>{{ task ? 'Edit Task' : 'New Task' }}</ion-title>
+        <ion-buttons slot="end">
+            <ion-button (click)="confirm()" [strong]="true">Save</ion-button>
+        </ion-buttons>
+    </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+    <ion-item class="glass-item">
+        <ion-input label="Title" labelPlacement="stacked" type="text" placeholder="Enter task title"
+            [(ngModel)]="title">
+        </ion-input>
+    </ion-item>
+
+    <ion-item class="glass-item">
+        <ion-textarea label="Description" labelPlacement="stacked" placeholder="Enter description"
+            [(ngModel)]="description">
+        </ion-textarea>
+    </ion-item>
+
+    <ion-item class="glass-item">
+        <ion-label>Deadline</ion-label>
+        <ion-datetime-button datetime="datetime"></ion-datetime-button>
+    </ion-item>
+
+    <ion-modal [keepContentsMounted]="true">
+        <ng-template>
+            <ion-datetime id="datetime" presentation="date-time" [(ngModel)]="deadline"
+                [showDefaultButtons]="true"></ion-datetime>
+        </ng-template>
+    </ion-modal>
+</ion-content>
